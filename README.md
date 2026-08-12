@@ -28,7 +28,7 @@ GitHub: [@jandrogv](https://github.com/jandrogv) ·
 
 ### Fraud Detection with Autoencoders and Variational Autoencoders
 
-![Proposed fraud-detection project visual; owner-selected image required](assets/projects/fraud-detection.png)
+![Reconstruction-based anomaly-detection workflow comparing PCA, autoencoder and variational autoencoder approaches](assets/projects/fraud-detection.png)
 
 An academic machine-learning project that examines reconstruction-based anomaly
 detection in highly imbalanced transaction data. The work compares a PCA
@@ -47,11 +47,13 @@ dataset is not redistributed through the portfolio project.
 **Technologies:** Python · pandas · NumPy · scikit-learn · TensorFlow · Keras ·
 imbalanced-learn · Matplotlib · Seaborn
 
+[View project](https://github.com/jandrogv/fraud-detection-autoencoders)
+
 ---
 
 ### Demographic and Water-Resource Analysis in Spain
 
-![Proposed water-resource dashboard visual](assets/projects/water-dashboard.png)
+![Power BI dashboard for water-resource analysis in Spain](assets/projects/water-dashboard.png)
 
 An academic data-analysis project that brings together Spanish demographic and
 water-resource information through a two-stage R Markdown ETL and analysis
@@ -97,17 +99,3 @@ Seaborn
 
 - LinkedIn:
   https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/
-
-<!-- OWNER REVIEW CHECKLIST — REMOVE BEFORE PUBLICATION -->
-
-- Confirm the Fraud repository rename and public visibility, then provide the
-  final public profile URL.
-- Select and approve one Fraud image after inspecting the repository for a
-  model-comparison, reconstruction-error, ROC or confusion-matrix, or
-  autoencoder/VAE architecture visual.
-- Create and review the optimised Water dashboard copy before adding it to the
-  future profile repository.
-- Add professional email and CV or portfolio links only if the owner provides
-  values for public use.
-- Confirm the final wording and image choices before applying this draft to
-  https://github.com/jandrogv/jandrogv.
