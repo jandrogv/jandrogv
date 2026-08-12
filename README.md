@@ -18,7 +18,6 @@ GitHub: [@jandrogv](https://github.com/jandrogv) ·
 match probabilities and a deployed data product.**
 
 [**Live App**](https://atpinsight-two.vercel.app/) ·
-[View Repository](https://github.com/jandrogv/tennis-atp-predictor)
 
 <p align="center">
   <a href="https://atpinsight-two.vercel.app/"><img src="assets/projects/tennis-home.png" alt="ATP Insight home page presenting an interactive ATP match-prediction product" width="49%"></a>
@@ -39,6 +38,8 @@ private scraping, training, credentials or automation systems.
 
 **Technologies:** Python · pandas · NumPy · scikit-learn · XGBoost · Next.js ·
 React · TypeScript · Tailwind CSS · Vercel
+
+[View Repository](https://github.com/jandrogv/tennis-atp-predictor)
 
 *Experimental portfolio and research product. Probabilities do not guarantee
 outcomes and are not betting advice. Historical coverage varies, and the
