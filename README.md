@@ -4,8 +4,8 @@ Data Analytics · Data Science · Machine Learning · Applied AI · Data Product
 
 I build evidence-based data products that connect data preparation and
 analysis with machine learning, clear visual communication and usable
-interfaces. My academic background spans Biochemistry and Molecular Biology,
-Data Science and Artificial Intelligence. Based in Spain.
+interfaces. I hold a degree in Data Science and a master’s degree in
+Artificial Intelligence. Based in Spain.
 
 GitHub: [@jandrogv](https://github.com/jandrogv) ·
 [LinkedIn](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
