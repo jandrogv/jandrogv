@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="123" viewBox="0 0 360 123" role="img" aria-labelledby="name">
+  <title id="name">Water use</title>
+  <rect width="360" height="123" rx="12" fill="#0d2438"/>
+  <g opacity=".95" transform="translate(64 4) scale(.8)"><path d="M192 29q18 14 36 0t36 0t36 0t36 0" fill="none" stroke="#8ad3ff" stroke-width="3" opacity="1.00"/><path d="M192 39q18 14 36 0t36 0t36 0t36 0" fill="none" stroke="#8ad3ff" stroke-width="3" opacity="0.89"/><path d="M192 49q18 14 36 0t36 0t36 0t36 0" fill="none" stroke="#8ad3ff" stroke-width="3" opacity="0.78"/><path d="M192 59q18 14 36 0t36 0t36 0t36 0" fill="none" stroke="#8ad3ff" stroke-width="3" opacity="0.67"/><path d="M192 69q18 14 36 0t36 0t36 0t36 0" fill="none" stroke="#8ad3ff" stroke-width="3" opacity="0.56"/><path d="M192 79q18 14 36 0t36 0t36 0t36 0" fill="none" stroke="#8ad3ff" stroke-width="3" opacity="0.45"/><circle cx="246" cy="22" r="7" stroke-width="2" fill="#ffbe72" stroke="#0d2438"/></g>
+  <text x="21" y="46" font-family="Consolas, Courier New, monospace" font-size="30" fill="#8ad3ff" font-weight="bold">02</text>
+  <text x="20" y="102" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="36" letter-spacing="-.6" fill="#f3f8fa">Water use</text>
+</svg>
