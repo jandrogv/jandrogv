@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="432" viewBox="0 0 1000 432" role="img" aria-labelledby="title description">
+  <title id="title">Fraud alerts in the original autoencoder test</title>
+  <desc id="description">Two bars with different denominators. The model detected 86.65 percent of fraud cases. Only 11.77 percent of alerts were fraud.</desc>
+  <rect width="1000" height="432" rx="14" fill="#0d2032"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="50" y="58" font-size="26" fill="#bfd0de" font-weight="600" letter-spacing="2">AUTOENCODER  /  HISTORICAL TEST</text>
+    <g fill="#f7fafc" font-size="34" font-weight="600">
+      <text x="50" y="132">Recall</text>
+      <text x="50" y="294">Precision</text>
+    </g>
+    <g fill="#cedce8" font-size="30">
+      <text x="175" y="132">Share of fraud cases detected</text>
+      <text x="224" y="294">Share of alerts that were fraud</text>
+    </g>
+    <g font-size="42" font-weight="700" text-anchor="end">
+      <text x="950" y="132" fill="#5be0c3">86.65%</text>
+      <text x="950" y="294" fill="#ffbe72">11.77%</text>
+    </g>
+    <g fill="#31485d">
+      <rect x="50" y="162" width="900" height="40" rx="6"/>
+      <rect x="50" y="324" width="900" height="40" rx="6"/>
+    </g>
+    <rect x="50" y="162" width="779.85" height="40" rx="6" fill="#5be0c3"/>
+    <rect x="50" y="324" width="105.93" height="40" rx="6" fill="#ffbe72"/>
+    <g fill="#bfd0de" font-size="24">
+      <text x="50" y="404">0%</text>
+      <text x="950" y="404" text-anchor="end">100%</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="152" viewBox="0 0 180 152" role="img" aria-labelledby="name">
+  <title id="name">ATP Insight</title>
+  <rect width="180" height="152" rx="10" fill="#0d2438"/>
+  <g opacity=".95" transform="translate(-46 4) scale(.605)"><g transform="translate(0 1)" fill="none" stroke="#5be0c3" stroke-width="2.2" stroke-linejoin="round">
+ <g transform="translate(226 15) skewX(-23)">
+   <path d="M0 0H120V70H0Z M0 8H120 M0 62H120 M21 8V62 M99 8V62 M21 35H99"/>
+   <path d="M60 -3V73" stroke-width="3.5" stroke="#f3f8fa"/>
+ </g>
+ <circle cx="297" cy="36" r="8" fill="#ffbe72" stroke="#0d2438" stroke-width="3"/></g></g>
+  <text x="14" y="42" font-family="Consolas, Courier New, monospace" font-size="29" fill="#5be0c3" font-weight="bold">01</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="33" letter-spacing="-.7" fill="#f3f8fa">
+    <text x="13" y="96">ATP</text>
+    <text x="13" y="133">Insight</text>
+  </g>
+</svg>

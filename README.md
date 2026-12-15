@@ -1,110 +1,66 @@
 # Alejandro Gil Villar
 
-Data Analytics · Data Science · Machine Learning · Applied AI · Data Products
+**Data Scientist** · Machine Learning & Analytics
 
-I build evidence-based data products that connect data preparation and
-analysis with machine learning, clear visual communication and usable
-interfaces. I hold a degree in Data Science and a master’s degree in
-Artificial Intelligence. Based in Spain.
+I build **web apps and dashboards** for exploring data, from tennis matchups to water use across Spain. I hold a bachelor’s in Data Science and a master’s in Artificial Intelligence.
 
-GitHub: [@jandrogv](https://github.com/jandrogv) ·
-[LinkedIn](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
-
-## Featured projects
-
-### 1. ATP Insight
-
-**End-to-end ATP tennis analytics, from historical records to interpretable
-match probabilities and a deployed data product.**
-
-[**Live App**](https://atpinsight-two.vercel.app/) ·
+[Connect on LinkedIn](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
 
 <p align="center">
-  <a href="https://atpinsight-two.vercel.app/"><img src="assets/projects/tennis-home.png" alt="ATP Insight home page presenting an interactive ATP match-prediction product" width="49%"></a>
-  <a href="https://atpinsight-two.vercel.app/"><img src="assets/projects/tennis-atp-insight.png" alt="ATP Insight match prediction with player probabilities, context and interpretable model signals" width="49%"></a>
+  <a href="#atp-insight"><picture><source media="(max-width: 600px)" srcset="assets/identity/atp-small.svg"><img src="assets/identity/atp.svg" width="32%" alt="01 · ATP Insight"></picture></a>
+  <a href="#water-use-in-spain"><picture><source media="(max-width: 600px)" srcset="assets/identity/water-small.svg"><img src="assets/identity/water.svg" width="32%" alt="02 · Water use in Spain"></picture></a>
+  <a href="#fraud-detection"><picture><source media="(max-width: 600px)" srcset="assets/identity/fraud-small.svg"><img src="assets/identity/fraud.svg" width="32%" alt="03 · Fraud detection"></picture></a>
 </p>
 
-ATP Insight transforms public historical ATP records into curated analytical
-data products for predictions, rankings, players and tournaments. The workflow
-connects data acquisition with normalization and quality controls,
-tennis-specific feature engineering, general and surface Elo context, candidate
-model comparison and probability-oriented evaluation. XGBoost is retained as
-the selected public result.
+## ATP Insight
 
-The finished Next.js application turns those outputs into inspectable match
-predictions, player comparisons, tournament context and model-transparency
-views. Its public delivery uses versioned static datasets rather than exposing
-private scraping, training, credentials or automation systems.
+**Who has the edge on clay?** Compare two players’ recent form, rankings and surface-specific Elo ratings in my tennis analytics app.
 
-**Technologies:** Python · pandas · NumPy · scikit-learn · XGBoost · Next.js ·
-React · TypeScript · Tailwind CSS · Vercel
+[**Try ATP Insight**](https://atpinsight-two.vercel.app/) · [View the repository](https://github.com/jandrogv/tennis-atp-predictor) · [Read the evaluation](https://github.com/jandrogv/tennis-atp-predictor/blob/main/docs/evaluation.md)
 
-[View Repository](https://github.com/jandrogv/tennis-atp-predictor)
+[![ATP Insight home page with tournament and match previews](assets/projects/tennis-home.png)](https://atpinsight-two.vercel.app/)
 
-*Experimental portfolio and research product. Probabilities do not guarantee
-outcomes and are not betting advice. Historical coverage varies, and the
-documented evaluation and Elo-timing limitations remain relevant.*
+I cleaned historical ATP records, compared models and built an interactive view of the signals behind each experimental match prediction.
+
+`Python` `XGBoost` `Next.js` `TypeScript`
+
+> Two Elo features in the October 2026 evaluation included the match result. Those scores cannot tell us how well the model predicts an unseen match.
+
+[![Match detail with both players’ estimated win probabilities and model signals](assets/projects/tennis-atp-insight.png)](https://atpinsight-two.vercel.app/)
+
+<details>
+<summary>How to interpret the match probabilities</summary>
+
+The same matches were used to select the model and report its performance.
+Historical coverage varies and published data can lag behind recent matches.
+The estimates are experimental, carry no guarantee and do not constitute betting advice.
+
+</details>
+
+## Water use in Spain
+
+**How much water reaches households each day?** For my bachelor’s thesis, I combined public population records (1975–2021) and water supply data (2000–2020) in R. I built a multilingual Power BI dashboard so readers can compare regions and years.
+
+[![Power BI dashboard comparing water distribution, household use and regional supply in Spain](assets/projects/water-dashboard.png)](https://github.com/jandrogv/spain-water-birth-rate-analysis/blob/main/docs/power-bi-dashboard.md)
+
+Household supply fell from about **170 to 120–130 litres per person per day** in the series described in [my thesis, page 77](https://github.com/jandrogv/spain-water-birth-rate-analysis/blob/main/report/bachelor-thesis-es.pdf#page=77). The analysis does not establish a cause.
+
+`R` `R Markdown` `Power BI`
+
+[**Explore the dashboard screenshots**](https://github.com/jandrogv/spain-water-birth-rate-analysis/blob/main/docs/power-bi-dashboard.md) · [View the repository](https://github.com/jandrogv/spain-water-birth-rate-analysis)
+
+## Fraud detection
+
+**How many alerts would an analyst have to review?** For my master’s thesis, I compared PCA, an autoencoder and a variational autoencoder. I flagged transactions whose reconstruction error exceeded the 95th percentile of training errors.
+
+![Autoencoder test results. Recall was 86.65% of fraud cases and precision was 11.77% of alerts.](assets/projects/fraud-recall-precision.svg)
+
+The autoencoder trained on normal transactions detected **86.65% of fraud cases**, yet only **11.77% of alerts** corresponded to fraud. That means roughly 88 of every 100 alerts were false positives.
+
+`Python` `TensorFlow` `Keras`
+
+These are historical academic results. The original transaction data is excluded.
 
 ---
 
-### 2. Demographic and Water-Resource Analysis in Spain
-
-![Power BI dashboard for water-resource analysis in Spain](assets/projects/water-dashboard.png)
-
-An academic analytics project integrating public demographic and water-resource
-data through a two-stage R Markdown ETL and analysis workflow. It combines data
-cleaning, derived indicators, temporal analysis, geographic analysis and an
-interactive Power BI dashboard.
-
-The analysis covers population data from 1975–2021 and water-resource data from
-2000–2020. It does not demonstrate a causal relationship between the
-demographic and water variables.
-
-**Technologies:** R · R Markdown · tidyverse · readxl · ggplot2 · sf · mapSpain ·
-Power BI · Excel
-
-[View Project](https://github.com/jandrogv/spain-water-birth-rate-analysis)
-
----
-
-### 3. Fraud Detection with Autoencoders and Variational Autoencoders
-
-![Reconstruction-based anomaly-detection workflow comparing PCA, autoencoder and variational autoencoder approaches](assets/projects/fraud-detection.png)
-
-An academic machine-learning project exploring reconstruction-based anomaly
-detection in highly imbalanced transaction data. It compares a PCA baseline,
-a conventional autoencoder and a variational autoencoder through reconstruction
-error, threshold selection and multi-metric evaluation.
-
-The project provides focused evidence of deep-learning experimentation and
-careful interpretation of false positives and low-precision trade-offs. It is
-not a production fraud-detection system, and the original dataset is not
-redistributed.
-
-**Technologies:** Python · pandas · NumPy · scikit-learn · TensorFlow · Keras ·
-imbalanced-learn · Matplotlib · Seaborn
-
-[View Project](https://github.com/jandrogv/fraud-detection-autoencoders)
-
-## Technical toolkit
-
-**Programming & Data:** Python, R, pandas, NumPy, tidyverse, readxl and Excel
-
-**Machine Learning & AI:** scikit-learn, XGBoost, TensorFlow/Keras,
-autoencoders, anomaly detection and probability modelling
-
-**Analytics & Visualisation:** Power BI, Matplotlib, Seaborn, ggplot2, sf and
-geographic analysis
-
-**Product & Web:** Next.js, React, TypeScript and Tailwind CSS
-
-**Workflow & Delivery:** GitHub, R Markdown, Vercel and technical documentation
-
-## Project in preparation
-
-- **Parcel management and agricultural analytics platform** — being prepared
-  for public presentation.
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
+[**Connect on LinkedIn**](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
