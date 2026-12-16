@@ -61,6 +61,8 @@ The autoencoder trained on normal transactions detected **86.65% of fraud cases*
 
 These are historical academic results. The original transaction data is excluded.
 
+[**View the repository**](https://github.com/jandrogv/fraud-detection-autoencoders)
+
 ---
 
 [**Connect on LinkedIn**](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
