@@ -4,7 +4,7 @@
 
 I build **web apps and dashboards** for exploring data, from tennis matchups to water use across Spain. I hold a bachelor’s in Data Science and a master’s in Artificial Intelligence.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
+[**View my portfolio**](https://jandrogv.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
 
 <p align="center">
   <a href="#atp-insight"><picture><source media="(max-width: 600px)" srcset="assets/identity/atp-small.svg"><img src="assets/identity/atp.svg" width="32%" alt="01 · ATP Insight"></picture></a>
