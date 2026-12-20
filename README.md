@@ -7,9 +7,10 @@ I build **web apps and dashboards** for exploring data, from tennis matchups to 
 [**View my portfolio**](https://jandrogv.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
 
 <p align="center">
-  <a href="#atp-insight"><picture><source media="(max-width: 600px)" srcset="assets/identity/atp-small.svg"><img src="assets/identity/atp.svg" width="32%" alt="01 · ATP Insight"></picture></a>
-  <a href="#water-use-in-spain"><picture><source media="(max-width: 600px)" srcset="assets/identity/water-small.svg"><img src="assets/identity/water.svg" width="32%" alt="02 · Water use in Spain"></picture></a>
-  <a href="#fraud-detection"><picture><source media="(max-width: 600px)" srcset="assets/identity/fraud-small.svg"><img src="assets/identity/fraud.svg" width="32%" alt="03 · Fraud detection"></picture></a>
+  <a href="#atp-insight"><picture><source media="(max-width: 600px)" srcset="assets/identity/atp-small.svg"><img src="assets/identity/atp.svg" width="23%" alt="01 · ATP Insight"></picture></a>
+  <a href="#water-use-in-spain"><picture><source media="(max-width: 600px)" srcset="assets/identity/water-small.svg"><img src="assets/identity/water.svg" width="23%" alt="02 · Water use in Spain"></picture></a>
+  <a href="#fraud-detection"><picture><source media="(max-width: 600px)" srcset="assets/identity/fraud-small.svg"><img src="assets/identity/fraud.svg" width="23%" alt="03 · Fraud detection"></picture></a>
+  <a href="#parcelas"><picture><source media="(max-width: 600px)" srcset="assets/identity/parcelas-small.svg"><img src="assets/identity/parcelas.svg" width="23%" alt="04 · Parcelas"></picture></a>
 </p>
 
 ## ATP Insight
@@ -62,6 +63,21 @@ The autoencoder trained on normal transactions detected **86.65% of fraud cases*
 These are historical academic results. The original transaction data is excluded.
 
 [**View the repository**](https://github.com/jandrogv/fraud-detection-autoencoders)
+
+## Parcelas
+
+**What’s left to do on this plot?** I’m building a field notebook for growers in Spain. It keeps observations and unfinished tasks together. After an initial online setup, growers can log work offline.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/parcelas-small.svg">
+  <img src="assets/projects/parcelas.svg" alt="La Loma, one of six fictional plots. The grower has cleaned the irrigation filter and still needs to measure water flow at the end of the line.">
+</picture>
+
+In this example, a grower noticed uneven water pressure at La Loma. The checklist shows exactly where to resume the irrigation check on the next visit.
+
+`TypeScript` `HTML` `CSS`
+
+**Private prototype** · The portfolio example uses six fictional plots.
 
 ---
 

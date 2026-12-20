@@ -1,12 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="123" viewBox="0 0 360 123" role="img" aria-labelledby="name">
-  <title id="name">ATP Insight</title>
-  <rect width="360" height="123" rx="12" fill="#0d2438"/>
-  <g opacity=".95" transform="translate(64 4) scale(.8)"><g transform="translate(0 1)" fill="none" stroke="#5be0c3" stroke-width="2.2" stroke-linejoin="round">
- <g transform="translate(226 15) skewX(-23)">
-   <path d="M0 0H120V70H0Z M0 8H120 M0 62H120 M21 8V62 M99 8V62 M21 35H99"/>
-   <path d="M60 -3V73" stroke-width="3.5" stroke="#f3f8fa"/>
- </g>
- <circle cx="297" cy="36" r="8" fill="#ffbe72" stroke="#0d2438" stroke-width="3"/></g></g>
-  <text x="21" y="46" font-family="Consolas, Courier New, monospace" font-size="30" fill="#5be0c3" font-weight="bold">01</text>
-  <text x="20" y="102" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="36" letter-spacing="-.6" fill="#f3f8fa">ATP Insight</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="208" viewBox="0 0 418 208" role="img" aria-labelledby="tit"><title id="tit">ATP Insight</title>
+<defs><clipPath id="frame"><rect width="418" height="208" rx="15"/></clipPath></defs>
+<g clip-path="url(#frame)" font-family="Segoe UI, Arial, sans-serif"><defs><linearGradient id="tint" x2="1" y2=".6"><stop stop-color="#062f2e"/><stop offset="1" stop-color="#0f875a"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#tint)"/><g transform="translate(0 0) scale(1)"><g transform="translate(107,31) rotate(-17 135 55)" fill="none" stroke="#cbffe5" stroke-width="2.8" opacity=".8"><path d="M0 0h362v164H0zM0 16h362M0 148h362M78 16v132M288 16v132M78 82h210M183 -8v180"/></g><path d="M45 155Q125 30 302 74" fill="none" stroke="#f4ffc0" stroke-dasharray="6 6" stroke-width="2"/><g transform="translate(285 30) scale(0.66)"><defs><radialGradient id="fuzz" cx=".32" cy=".21" r=".8"><stop stop-color="#f8ffac"/><stop offset=".66" stop-color="#d0ed34"/><stop offset="1" stop-color="#8cae15"/></radialGradient><clipPath id="roundball"><circle cx="60" cy="60" r="58"/></clipPath></defs><circle cx="60" cy="60" r="58" fill="url(#fuzz)"/><path clip-path="url(#roundball)" d="M4 -2Q76 56 -2 89M100 0Q41 58 116 113" transform="rotate(32 60 60)" stroke="#fffde2" stroke-width="5" fill="none"/></g></g><defs><linearGradient id="shade"><stop stop-color="#062f2e" stop-opacity=".87"/><stop offset="1" stop-color="#062f2e" stop-opacity="0"/></linearGradient></defs><rect width="114" height="100%" fill="url(#shade)"/>
+ <defs><linearGradient id="base" x2="0" y2="1"><stop stop-color="#062f2e" stop-opacity="0"/><stop offset="1" stop-color="#062f2e" stop-opacity=".97"/></linearGradient></defs>
+ <rect y="74.88" width="418" height="134.12" fill="url(#base)"/>
+ <text x="23" y="50" font-size="34" font-weight="650" fill="#e5fe69" font-family="Consolas,monospace">01</text>
+ <text x="20" y="178" font-size="46" font-weight="650" fill="white" letter-spacing="-1.5">ATP Insight</text></g></svg>
