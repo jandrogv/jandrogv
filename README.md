@@ -2,9 +2,28 @@
 
 **Data Scientist** · Machine Learning & Analytics
 
-I build **web apps and dashboards** for exploring data, from tennis matchups to water use across Spain. I hold a bachelor’s in Data Science and a master’s in Artificial Intelligence.
+I joined **SDG Group** as a Data Analyst and now work as a **Data Consultant**. I migrate data pipelines and reports, then check that the same inputs still produce the same results.
 
 [**View my portfolio**](https://jandrogv.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
+
+<details>
+<summary><strong>Professional experience</strong> · SDG Group &amp; Mistral</summary>
+
+**SDG Group** · Oct 2024 – Present
+
+Data Analyst → **Data Consultant**
+
+- Rebuilt a daily record-matching process in Python. It ran faster, and I checked the results against the original output row by row.
+- Migrated reports from Qlik Sense to Power BI and checked measures using the same filters and Snowflake tables.
+- Moved ETL logic into SQL views so I could inspect each calculation step separately.
+
+**Mistral** · Data Analyst Intern · Jan 2024 – Apr 2024
+
+I created synthetic datasets, data models and report pages for BI demos covering HR, finance and sales.
+
+**Education** · Master’s in Artificial Intelligence · Bachelor’s in Data Science
+
+</details>
 
 <p align="center">
   <a href="#atp-insight"><picture><source media="(max-width: 600px)" srcset="assets/identity/atp-small.svg"><img src="assets/identity/atp.svg" width="23%" alt="01 · ATP Insight"></picture></a>
