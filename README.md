@@ -23,6 +23,8 @@ I created synthetic datasets, data models and report pages for BI demos covering
 
 **Education** · Master’s in Artificial Intelligence · Bachelor’s in Data Science
 
+[See four examples of my work](https://jandrogv.github.io/#experience)
+
 </details>
 
 <p align="center">
@@ -36,7 +38,7 @@ I created synthetic datasets, data models and report pages for BI demos covering
 
 **Who has the edge on clay?** Compare two players’ recent form, rankings and surface-specific Elo ratings in my tennis analytics app.
 
-[**Try ATP Insight**](https://atpinsight-two.vercel.app/) · [View the repository](https://github.com/jandrogv/tennis-atp-predictor) · [Read the evaluation](https://github.com/jandrogv/tennis-atp-predictor/blob/main/docs/evaluation.md)
+[**Try ATP Insight**](https://atpinsight-two.vercel.app/) · [Compare Alcaraz and Sinner](https://jandrogv.github.io/#atp) · [View the repository](https://github.com/jandrogv/tennis-atp-predictor) · [Read the evaluation](https://github.com/jandrogv/tennis-atp-predictor/blob/main/docs/evaluation.md)
 
 [![ATP Insight home page with tournament and match previews](assets/projects/tennis-home.png)](https://atpinsight-two.vercel.app/)
 
@@ -67,7 +69,7 @@ Household supply fell from about **170 to 120–130 litres per person per day** 
 
 `R` `R Markdown` `Power BI`
 
-[**Explore the dashboard screenshots**](https://github.com/jandrogv/spain-water-birth-rate-analysis/blob/main/docs/power-bi-dashboard.md) · [View the repository](https://github.com/jandrogv/spain-water-birth-rate-analysis)
+[**Browse the six dashboard screenshots**](https://jandrogv.github.io/#water) · [View the repository](https://github.com/jandrogv/spain-water-birth-rate-analysis)
 
 ## Fraud detection
 
@@ -81,7 +83,7 @@ The autoencoder trained on normal transactions detected **86.65% of fraud cases*
 
 These are historical academic results. The original transaction data is excluded.
 
-[**View the repository**](https://github.com/jandrogv/fraud-detection-autoencoders)
+[**Compare the models and their false alerts**](https://jandrogv.github.io/#fraud) · [View the repository](https://github.com/jandrogv/fraud-detection-autoencoders)
 
 ## Parcelas
 
@@ -96,8 +98,8 @@ In this example, a grower noticed uneven water pressure at La Loma. The checklis
 
 `TypeScript` `HTML` `CSS`
 
-**Private prototype** · The portfolio example uses six fictional plots.
+[**Explore the six fictional plots**](https://jandrogv.github.io/#parcelas) · Private prototype
 
 ---
 
-[**Connect on LinkedIn**](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
+**Want to discuss a project or a role in data?** [Connect on LinkedIn](https://www.linkedin.com/in/alejandro-gil-villar-data-scientist/)
